@@ -1,0 +1,7 @@
+component,reference_count,replay_count,matched_count,mismatch_count,status
+step_detection,18,18,18,0,PASS
+classification,18,18,18,0,PASS
+cycle_tracking,9,9,9,0,PASS
+energy_accounting,5,5,5,0,PASS
+overload_alerts,2,2,2,0,PASS
+kettle_left_on_alerts,2,2,2,0,PASS

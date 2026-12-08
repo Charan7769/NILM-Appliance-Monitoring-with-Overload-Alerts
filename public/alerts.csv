@@ -1,0 +1,5 @@
+alert_id,alert_type,timestamp,second,appliance,measured_value,threshold,severity,message,status
+alert_001,OVERLOAD,2026-01-01 00:44:10,2650,aggregate,3433.91,3000.0,CRITICAL,Overload detected! Aggregate power (3433.9 W) exceeds safety threshold (3000.0 W).,ACTIVE
+alert_002,OVERLOAD,2026-01-01 00:45:00,2700,aggregate,1430.58,2800.0,WARNING,Overload cleared. Aggregate power (1430.6 W) dropped below reset threshold (2800.0 W) after 50 s.,CLEARED
+alert_003,KETTLE_LEFT_ON,2026-01-01 00:53:59,3239,kettle,241.0,240.0,WARNING,Kettle left-on alert! Continuous runtime of 241 s exceeds 240 s threshold.,ACTIVE
+alert_004,KETTLE_LEFT_ON,2026-01-01 00:54:58,3298,kettle,300.0,240.0,WARNING,Kettle left-on alert cleared. Kettle turned OFF after 300 s operating duration.,CLEARED

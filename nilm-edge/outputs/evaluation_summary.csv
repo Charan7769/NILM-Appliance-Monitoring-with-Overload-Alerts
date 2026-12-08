@@ -1,0 +1,18 @@
+metric,value,unit,target,status
+Event Detection Precision,100.0,%,≥ 95.0%,PASS
+Event Detection Recall,100.0,%,≥ 95.0%,PASS
+Event Detection F1 Score,100.0,%,≥ 95.0%,PASS
+Appliance Classification Accuracy,100.0,%,≥ 90.0%,PASS
+Cycle Matching Rate,100.0,%,100.0%,PASS
+Mean Cycle Runtime Error,0.89,s,Measured,Measured
+Energy Mean Absolute Percentage Error (MAPE),1.17,%,≤ 5.0%,PASS
+Maximum Appliance Energy Error,3.02,%,≤ 5.0%,PASS
+Appliances Within 5% Target,5 / 5,count,5 / 5 (100%),PASS
+Household Active Energy Error,0.29,%,≤ 5.0%,PASS
+Overload Alert Precision,100.0,%,100.0%,PASS
+Overload Alert Recall,100.0,%,100.0%,PASS
+Kettle Left-On Alert Precision,100.0,%,100.0%,PASS
+Kettle Left-On Alert Recall,100.0,%,100.0%,PASS
+Kettle Left-On Alert Delay,1.0,s,Measured,Measured
+Record-Count Transmission Reduction,99.5,%,Measured,Measured
+Record Compression Ratio,200.0,ratio,Measured,Measured

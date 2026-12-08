@@ -1,0 +1,6 @@
+{
+  "name": "NILM Edge Computing - Synthetic Load Generator",
+  "description": "Case Study 08: Non-Intrusive Appliance Load Monitoring (NILM) with Overload and Left-On Alerts - Phase 1 Synthetic Data Generation and Validation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
